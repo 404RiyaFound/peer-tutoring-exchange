@@ -45,3 +45,4 @@ Results:
 - PATCH kept omitted and null fields unchanged.
 - Duplicate email returned 409; invalid input returned 400.
 - Unknown profile and unknown owner returned 404.
+- Records were still present after restarting the app.
