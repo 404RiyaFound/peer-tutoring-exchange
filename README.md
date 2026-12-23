@@ -1,5 +1,14 @@
 # Peer Tutoring Exchange (Lab 02)
 
+## Setup
+
+Needs Java 21 or later and PostgreSQL.
+
+    createdb peer_tutoring
+    ./mvnw spring-boot:run
+
+Set `DB_USERNAME` and `DB_PASSWORD` if your PostgreSQL login differs from the defaults in `application.properties`.
+
 ## Endpoints
 
 | Method          | Path                                                                |
@@ -31,7 +40,6 @@ Example body for POST /api/listings:
 Run `./requests.sh`, then restart the app and GET both lists to confirm the records persist.
 
 Results:
-
 - requests.sh: all 19 requests returned the expected status (201, 200, 400, 404, 409).
 - Tag search matched regardless of case; an unknown tag returned [].
 - PATCH kept omitted and null fields unchanged.
